@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chef - Scan & Cook</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>👨‍🍳 AI Chef Maker</h1>
+        <p class="subtitle">Fridge ke bache-kuche samaan ki photo khicho, AI mast recipe batayega!</p>
+
+        <!-- Filters Section -->
+        <div class="filters">
+            <select id="dietType">
+                <option value="Veg">Pure Veg Only 🥦</option>
+                <option value="Non-Veg">Non-Veg Allowed 🍗</option>
+            </select>
+            <select id="dietGoal">
+                <option value="Normal">Normal Tasty Food 😋</option>
+                <option value="High-Protein">Gym Diet (High Protein) 💪</option>
+                <option value="Weight-Loss">Weight Loss Diet 🥗</option>
+            </select>
+        </div>
+
+        <!-- Upload Box -->
+        <div class="upload-box" id="dropArea">
+            <input type="file" id="imageInput" accept="image/*" hidden>
+            <label for="imageInput" class="upload-label">
+                <div class="upload-icon">📸</div>
+                <span>Photo Click Karo ya Upload Karo</span>
+            </label>
+        </div>
+
+        <button id="generateBtn" class="btn">Generate Recipe ✨</button>
+
+        <!-- Loading Spinner -->
+        <div id="loading" class="hidden">
+            <div class="spinner"></div>
+            <p>AI Chef Recipe Soch Raha Hai... 5 Second Ruko... 🧠</p>
+        </div>
+
+        <!-- Result Section -->
+        <div id="recipeResult" class="result-box hidden">
+            <h2>📜 Aapki Khaas Recipe:</h2>
+            <div id="recipeContent"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
